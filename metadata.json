@@ -1,0 +1,6 @@
+{
+  "name": "Video Wallpaper",
+  "description": "Use vertical videos as live wallpapers with custom scaling & seamless loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
